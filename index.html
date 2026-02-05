@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ELMS | Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="login-wrapper">
+  <div class="login-card">
+    <h1>Sign In to Your Account</h1>
+    <p class="subtitle">
+      Welcome to a smarter way of managing employees and leaves.
+    </p>
+
+    <div class="divider"><span>or</span></div>
+
+    <label>Email / Username</label>
+    <input type="text" id="username" placeholder="Enter your email or username">
+
+    <label>Password</label>
+    <div class="password-box">
+      <input type="password" id="password" placeholder="Enter your password">
+      <span class="eye" onclick="togglePassword()">👁</span>
+    </div>
+
+    <div class="forgot">Forgot your password?</div>
+
+    <button type="button" onclick="loginUser()">Sign In</button>
+    <p class="register-link">
+  Don’t have an account?
+  <a href="register.html">Register</a>
+</p>
+  </div>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

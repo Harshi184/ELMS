@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ELMS | Manager</title>
+  <link rel="stylesheet" href="manager.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="logo">Your Logo</div>
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<div class="main">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar">
+    <img src="https://i.imgur.com/6VBx3io.png">
+    <h4 id="mgrName">Manager</h4>
+    <p id="mgrId">MGR001</p>
+
+    <ul class="menu">
+      <li class="active" onclick="showLeaveSection()">Manage Leave</li>
+      <li onclick="showEmployeeList()">Employee List</li>
+      <li onclick="logout()">Logout</li>
+    </ul>
+  </aside>
+
+  <!-- CONTENT AREA -->
+  <section class="content">
+
+    <!-- LEAVE REQUESTS -->
+    <div id="leaveSection">
+      <h2>Manage Leave Requests</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Employee</th>
+            <th>Leave Type</th>
+            <th>Dates</th>
+            <th>Reason</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="leaveTable"></tbody>
+      </table>
+    </div>
+
+    <!-- EMPLOYEE LIST (FULL PAGE) -->
+    <div id="employeeListSection" class="hidden">
+      <h2>Employee List</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Phone</th>
+          </tr>
+        </thead>
+        <tbody id="employeeTable"></tbody>
+      </table>
+    </div>
+
+  </section>
+
+</div>
+
+<script src="manager.js"></script>
+</body>
+</html>

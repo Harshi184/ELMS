@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #05060f;
+  overflow: hidden;
+}
+
+/* BACKGROUND */
+.bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top, #4f6cff, transparent 60%),
+    radial-gradient(circle at bottom, #1b1f3b, #05060f 70%);
+  z-index: -1;
+}
+
+/* CENTER */
+.register-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.register-card {
+  width: 440px;
+  padding: 35px;
+  border-radius: 0px;
+  background: rgba(20, 22, 40, 0.75);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 0 60px rgba(79, 108, 255, 0.35);
+  color: white;
+}
+
+.register-card h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #b5b8ff;
+  margin-bottom: 25px;
+}
+
+
+
+/* DIVIDER */
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  position: relative;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  height: 1px;
+  width: 30%;
+  background: #444;
+  position: absolute;
+  top: 50%;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+/* INPUTS */
+label {
+  font-size: 13px;
+  color: #d1d3ff;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #2f335c;
+  background: #0c0f2e;
+  color: white;
+  margin-bottom: 18px;
+  outline: none;
+}
+
+input::placeholder {
+  color: #777;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(90deg, #5f7cff, #4f6cff);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  box-shadow: 0 10px 25px rgba(79,108,255,0.6);
+}
+
+/* TERMS */
+.terms {
+  font-size: 11px;
+  color: #aaa;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.terms span {
+  color: #9aa0ff;
+}
+
+.signin-link {
+  margin-top: 18px;
+  font-size: 13px;
+  text-align: center;
+  color: #aaa;
+}
+
+.signin-link a {
+  color: #9aa0ff;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.signin-link a:hover {
+  text-decoration: underline;
+}

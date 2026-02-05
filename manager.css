@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f9;
+}
+
+.topbar {
+  height: 55px;
+  background: #e3f0ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logout-btn {
+  background: #dc3545;
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  height: calc(100vh - 55px);
+}
+
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #020024, #090979, #00d4ff);
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.sidebar img {
+  width: 80px;
+  border-radius: 50%;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+.menu li {
+  padding: 14px 20px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.menu li:hover,
+.menu li.active {
+  background: #00aaff;
+}
+
+.content {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #0b0b3b;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+.hidden {
+  display: none;
+}
+
+button.action {
+  padding: 6px 12px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.approve { background: #28a745; }
+.reject { background: #dc3545; }

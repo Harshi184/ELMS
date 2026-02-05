@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ELMS | Employee</title>
+  <link rel="stylesheet" href="employee.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span class="menu">☰</span>
+  <span class="title">ELMS | EMPLOYEE</span>
+</div>
+
+<div class="main">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="profile">
+      <img src="https://i.imgur.com/6VBx3io.png">
+      <h4 id="empName">Employee</h4>
+      <p id="empId">EMP001</p>
+    </div>
+
+    <ul class="menu-list">
+      <li onclick="showEmployeeDetails()">Add Employee Details</li>
+      <li onclick="showPassword()">Change Password</li>
+      <li onclick="showLeaves()">Leaves</li>
+      <li onclick="signOut()">Sign Out</li>
+    </ul>
+  </aside>
+
+  <!-- CONTENT -->
+  <section class="content">
+
+    <!-- MY PROFILE -->
+    <div id="profileSection" class="hidden">    
+      <p><b>Name:</b> <span id="pName"></span></p>
+      <p><b>Username:</b> <span id="pUser"></span></p>
+      <p><b>Role:</b> Employee</p>
+    </div>
+
+    <!-- ADD EMPLOYEE DETAILS -->
+    <div id="employeeDetailsSection" class="hidden">
+      <h2>Add Employee Details</h2>
+      <input type="text" id="empEmail" placeholder="Email">
+      <input type="text" id="empDept" placeholder="Department">
+      <input type="text" id="empPhone" placeholder="Phone Number">
+      <button type="button" onclick="saveEmployeeDetails()">SAVE</button>
+    </div>
+
+    <!-- CHANGE PASSWORD -->
+    <div id="passwordSection" class="hidden">
+      <h2>Change Password</h2>
+      <input type="password" id="newPassword" placeholder="New Password">
+      <button type="button" onclick="changePassword()">UPDATE</button>
+    </div>
+
+    <!-- LEAVES -->
+    <div id="leaveSection">
+      <h2>Apply for Leave</h2>
+
+      <select id="leaveType">
+        <option value="">Select leave type...</option>
+        <option>Casual Leave</option>
+        <option>Sick Leave</option>
+        <option>Earned Leave</option>
+      </select>
+
+      <div class="dates">
+        <input type="date" id="fromDate">
+        <input type="date" id="toDate">
+      </div>
+
+      <textarea id="description" placeholder="Description"></textarea>
+
+      <button type="button" onclick="applyLeave()">APPLY</button>
+
+      <h3 style="margin-top:25px">My Leave Requests</h3>
+      <ul id="myLeaves"></ul>
+    </div>
+
+  </section>
+
+</div>
+
+<script src="employee.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #eee;
+}
+
+/* TOP BAR */
+.topbar {
+  height: 55px;
+  background: #0aa6b5;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.menu {
+  font-size: 22px;
+  margin-right: 15px;
+}
+
+/* MAIN */
+.main {
+  display: flex;
+  height: calc(100vh - 55px);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: #f2f5f5;
+}
+
+.profile {
+  text-align: center;
+  padding: 20px;
+  background: #e9f3f3;
+}
+
+.profile img {
+  width: 70px;
+  border-radius: 50%;
+}
+
+.profile h4 {
+  margin-top: 8px;
+}
+
+.profile p {
+  font-size: 12px;
+  color: gray;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li {
+  padding: 15px 25px;
+  cursor: pointer;
+}
+
+.menu-list li:hover {
+  background: #d7eeee;
+  border-left: 4px solid #0aa6b5;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  background: white;
+  padding: 40px;
+}
+
+h2 {
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+input, select, textarea {
+  width: 500px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 25px;
+  padding: 8px;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  height: 60px;
+}
+
+.dates {
+  display: flex;
+  gap: 40px;
+}
+
+button {
+  background: #3f51b5;
+  color: white;
+  border: none;
+  padding: 10px 28px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+#myLeaves li {
+  margin-top: 10px;
+  background: #f4f7fb;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.hidden {
+  display: none;
+}

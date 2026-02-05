@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ELMS | Register</title>
+  <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="register-wrapper">
+  <div class="register-card">
+
+    <h1>Create Your Account</h1>
+    <p class="subtitle">
+      Welcome to a smarter way of managing employees and leaves.
+    </p>
+
+    
+
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="Enter your full name">
+
+    <label>Email / Username</label>
+    <input type="text" id="username" placeholder="Enter your email">
+
+    <label>Phone Number</label>
+    <input type="text" id="phone" placeholder="Input your phone">
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter your password">
+
+    <label>Role</label>
+    <select id="role">
+      <option value="">Select role</option>
+      <option value="employee">Employee</option>
+      <option value="manager">Manager</option>
+      <option value="admin">Admin</option>
+    </select>
+
+    <button type="button" onclick="registerUser()">Register</button>
+
+    <p class="terms">
+      By clicking the button, you agree to our
+      <span>Terms</span>, <span>Privacy Policy</span> and <span>Security Policy</span>.
+    </p>
+   <p class="signin-link">
+  Already have an account?
+  <a href="index.html">Sign In</a>
+</p>
+
+
+  </div>
+</div>
+
+<script src="register.js"></script>
+</body>
+</html>
